@@ -1,0 +1,225 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" fill="none">
+  <defs>
+    <!-- Crimson metallic & luminous gradients -->
+    <linearGradient id="crimsonGrad" x1="80" y1="60" x2="432" y2="452" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E53E45" />
+      <stop offset="50%" stop-color="#B8292F" />
+      <stop offset="100%" stop-color="#7A151A" />
+    </linearGradient>
+
+    <linearGradient id="amberGrad" x1="120" y1="80" x2="392" y2="432" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFE09C" />
+      <stop offset="45%" stop-color="#E8A838" />
+      <stop offset="100%" stop-color="#B56E18" />
+    </linearGradient>
+
+    <linearGradient id="monogramGrad" x1="256" y1="124" x2="256" y2="380" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFF0C8" />
+      <stop offset="35%" stop-color="#F4CC7A" />
+      <stop offset="70%" stop-color="#E8A838" />
+      <stop offset="100%" stop-color="#C84038" />
+    </linearGradient>
+
+    <radialGradient id="coreGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFE5A3" stop-opacity="0.95" />
+      <stop offset="35%" stop-color="#E8A838" stop-opacity="0.45" />
+      <stop offset="70%" stop-color="#B8292F" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#B8292F" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="ambientCrimson" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#B8292F" stop-opacity="0.22" />
+      <stop offset="65%" stop-color="#B8292F" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#090707" stop-opacity="0" />
+    </radialGradient>
+
+    <filter id="glowAmber" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <filter id="glowCrimson" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="7" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Subtle atmospheric radial aura (transparent background outside) -->
+  <circle cx="256" cy="256" r="240" fill="url(#ambientCrimson)" />
+
+  <!-- Outer Precision Telemetry Ring -->
+  <circle cx="256" cy="256" r="228" stroke="#B8292F" stroke-width="1.5" stroke-opacity="0.45" />
+  <circle cx="256" cy="256" r="218" stroke="#E8A838" stroke-width="1" stroke-opacity="0.35" stroke-dasharray="4 8" />
+
+  <!-- Outer Segmented Orbital Arcs (Crimson + Amber) -->
+  <g filter="url(#glowCrimson)">
+    <path d="M 256 32 A 224 224 0 0 1 449.9 144" stroke="url(#crimsonGrad)" stroke-width="6" stroke-linecap="butt" />
+    <path d="M 449.9 368 A 224 224 0 0 1 256 480" stroke="url(#crimsonGrad)" stroke-width="6" stroke-linecap="butt" />
+    <path d="M 62.1 368 A 224 224 0 0 1 62.1 144" stroke="url(#crimsonGrad)" stroke-width="6" stroke-linecap="butt" />
+  </g>
+
+  <g filter="url(#glowAmber)">
+    <path d="M 465 178 A 224 224 0 0 1 465 334" stroke="url(#amberGrad)" stroke-width="3.5" stroke-linecap="round" />
+    <path d="M 102 92 A 224 224 0 0 1 220 35" stroke="url(#amberGrad)" stroke-width="3.5" stroke-linecap="round" />
+    <path d="M 220 477 A 224 224 0 0 1 102 420" stroke="url(#amberGrad)" stroke-width="3.5" stroke-linecap="round" />
+  </g>
+
+  <!-- Cardinal Precision Reticle Brackets -->
+  <g stroke="#F4CC7A" stroke-width="2.5" stroke-linecap="square">
+    <!-- Top -->
+    <line x1="256" y1="16" x2="256" y2="44" />
+    <line x1="244" y1="24" x2="268" y2="24" stroke-opacity="0.65" />
+    <!-- Bottom -->
+    <line x1="256" y1="468" x2="256" y2="496" />
+    <line x1="244" y1="488" x2="268" y2="488" stroke-opacity="0.65" />
+    <!-- Left -->
+    <line x1="16" y1="256" x2="44" y2="256" />
+    <line x1="24" y1="244" x2="24" y2="268" stroke-opacity="0.65" />
+    <!-- Right -->
+    <line x1="468" y1="256" x2="496" y2="256" />
+    <line x1="488" y1="244" x2="488" y2="268" stroke-opacity="0.65" />
+  </g>
+
+  <!-- 24 Radial Calibration Ticks -->
+  <g stroke="#E8A838" stroke-opacity="0.55" stroke-width="1.5">
+    <line x1="256" y1="48" x2="256" y2="60" transform="rotate(15 256 256)" />
+    <line x1="256" y1="48" x2="256" y2="66" transform="rotate(30 256 256)" stroke="#B8292F" stroke-width="2.5" stroke-opacity="0.85" />
+    <line x1="256" y1="48" x2="256" y2="60" transform="rotate(45 256 256)" />
+    <line x1="256" y1="48" x2="256" y2="66" transform="rotate(60 256 256)" stroke="#B8292F" stroke-width="2.5" stroke-opacity="0.85" />
+    <line x1="256" y1="48" x2="256" y2="60" transform="rotate(75 256 256)" />
+    <line x1="256" y1="48" x2="256" y2="60" transform="rotate(105 256 256)" />
+    <line x1="256" y1="48" x2="256" y2="66" transform="rotate(120 256 256)" stroke="#B8292F" stroke-width="2.5" stroke-opacity="0.85" />
+    <line x1="256" y1="48" x2="256" y2="60" transform="rotate(135 256 256)" />
+    <line x1="256" y1="48" x2="256" y2="66" transform="rotate(150 256 256)" stroke="#B8292F" stroke-width="2.5" stroke-opacity="0.85" />
+    <line x1="256" y1="48" x2="256" y2="60" transform="rotate(165 256 256)" />
+    <line x1="256" y1="48" x2="256" y2="60" transform="rotate(195 256 256)" />
+    <line x1="256" y1="48" x2="256" y2="66" transform="rotate(210 256 256)" stroke="#B8292F" stroke-width="2.5" stroke-opacity="0.85" />
+    <line x1="256" y1="48" x2="256" y2="60" transform="rotate(225 256 256)" />
+    <line x1="256" y1="48" x2="256" y2="66" transform="rotate(240 256 256)" stroke="#B8292F" stroke-width="2.5" stroke-opacity="0.85" />
+    <line x1="256" y1="48" x2="256" y2="60" transform="rotate(255 256 256)" />
+    <line x1="256" y1="48" x2="256" y2="60" transform="rotate(285 256 256)" />
+    <line x1="256" y1="48" x2="256" y2="66" transform="rotate(300 256 256)" stroke="#B8292F" stroke-width="2.5" stroke-opacity="0.85" />
+    <line x1="256" y1="48" x2="256" y2="60" transform="rotate(315 256 256)" />
+    <line x1="256" y1="48" x2="256" y2="66" transform="rotate(330 256 256)" stroke="#B8292F" stroke-width="2.5" stroke-opacity="0.85" />
+    <line x1="256" y1="48" x2="256" y2="60" transform="rotate(345 256 256)" />
+  </g>
+
+  <!-- Secondary Circular Neural Waveform Ring (r=182) -->
+  <circle cx="256" cy="256" r="184" stroke="url(#crimsonGrad)" stroke-width="2" stroke-opacity="0.7" />
+  <circle cx="256" cy="256" r="172" stroke="#F4CC7A" stroke-width="1" stroke-opacity="0.3" stroke-dasharray="14 6 3 6" />
+
+  <!-- Harmonic Circular Waveform Bars (Amadeus Acoustic Signature) -->
+  <g stroke="url(#amberGrad)" stroke-linecap="round" opacity="0.85">
+    <line x1="256" y1="74" x2="256" y2="88" stroke-width="3" transform="rotate(0 256 256)" />
+    <line x1="256" y1="68" x2="256" y2="92" stroke-width="3" transform="rotate(10 256 256)" />
+    <line x1="256" y1="76" x2="256" y2="86" stroke-width="2.5" transform="rotate(20 256 256)" />
+    <line x1="256" y1="65" x2="256" y2="95" stroke-width="3" transform="rotate(35 256 256)" stroke="#E53E45" />
+    <line x1="256" y1="72" x2="256" y2="90" stroke-width="2.5" transform="rotate(45 256 256)" />
+    <line x1="256" y1="75" x2="256" y2="87" stroke-width="2.5" transform="rotate(55 256 256)" />
+    <line x1="256" y1="66" x2="256" y2="94" stroke-width="3" transform="rotate(80 256 256)" />
+    <line x1="256" y1="62" x2="256" y2="98" stroke-width="3.5" transform="rotate(90 256 256)" stroke="#FFE09C" />
+    <line x1="256" y1="66" x2="256" y2="94" stroke-width="3" transform="rotate(100 256 256)" />
+    <line x1="256" y1="74" x2="256" y2="88" stroke-width="2.5" transform="rotate(125 256 256)" />
+    <line x1="256" y1="65" x2="256" y2="95" stroke-width="3" transform="rotate(145 256 256)" stroke="#E53E45" />
+    <line x1="256" y1="72" x2="256" y2="90" stroke-width="2.5" transform="rotate(160 256 256)" />
+    <line x1="256" y1="74" x2="256" y2="88" stroke-width="3" transform="rotate(180 256 256)" />
+    <line x1="256" y1="68" x2="256" y2="92" stroke-width="3" transform="rotate(190 256 256)" />
+    <line x1="256" y1="76" x2="256" y2="86" stroke-width="2.5" transform="rotate(200 256 256)" />
+    <line x1="256" y1="65" x2="256" y2="95" stroke-width="3" transform="rotate(215 256 256)" stroke="#E53E45" />
+    <line x1="256" y1="72" x2="256" y2="90" stroke-width="2.5" transform="rotate(225 256 256)" />
+    <line x1="256" y1="75" x2="256" y2="87" stroke-width="2.5" transform="rotate(235 256 256)" />
+    <line x1="256" y1="66" x2="256" y2="94" stroke-width="3" transform="rotate(260 256 256)" />
+    <line x1="256" y1="62" x2="256" y2="98" stroke-width="3.5" transform="rotate(270 256 256)" stroke="#FFE09C" />
+    <line x1="256" y1="66" x2="256" y2="94" stroke-width="3" transform="rotate(280 256 256)" />
+    <line x1="256" y1="74" x2="256" y2="88" stroke-width="2.5" transform="rotate(305 256 256)" />
+    <line x1="256" y1="65" x2="256" y2="95" stroke-width="3" transform="rotate(325 256 256)" stroke="#E53E45" />
+    <line x1="256" y1="72" x2="256" y2="90" stroke-width="2.5" transform="rotate(340 256 256)" />
+  </g>
+
+  <!-- Hexagonal Neural Matrix Lattice (Viktor Chondria Memory Structure) -->
+  <polygon
+    points="256,104 387.6,180 387.6,332 256,408 124.4,332 124.4,180"
+    stroke="#B8292F"
+    stroke-width="2"
+    stroke-opacity="0.55"
+    fill="#140C0B"
+    fill-opacity="0.35"
+  />
+  <polygon
+    points="256,122 372,189 372,323 256,390 140,323 140,189"
+    stroke="#E8A838"
+    stroke-width="1"
+    stroke-opacity="0.35"
+  />
+
+  <!-- Hex Vertex Synaptic Nodes -->
+  <g fill="#F4CC7A" filter="url(#glowAmber)">
+    <circle cx="256" cy="104" r="4" />
+    <circle cx="387.6" cy="180" r="3.5" fill="#E53E45" />
+    <circle cx="387.6" cy="332" r="4" />
+    <circle cx="256" cy="408" r="3.5" fill="#E53E45" />
+    <circle cx="124.4" cy="332" r="4" />
+    <circle cx="124.4" cy="180" r="3.5" fill="#E53E45" />
+  </g>
+
+  <!-- Central Glowing Core Aura -->
+  <circle cx="256" cy="256" r="108" fill="url(#coreGlow)" />
+
+  <!-- Viktor Chondria Inverted Chevron ('V' Neural Cradle) -->
+  <path
+    d="M 164 216 L 256 364 L 348 216"
+    stroke="url(#crimsonGrad)"
+    stroke-width="7"
+    stroke-linejoin="miter"
+    stroke-linecap="square"
+    opacity="0.88"
+    filter="url(#glowCrimson)"
+  />
+
+  <!-- Amadeus Stylized Futuristic 'A' Monogram -->
+  <g filter="url(#glowAmber)">
+    <!-- Outer A-Apex Frame -->
+    <path
+      d="M 256 130 L 352 346 L 322 346 L 256 194 L 190 346 L 160 346 Z"
+      fill="url(#monogramGrad)"
+    />
+    <!-- Precision Inner Cutout Bevel -->
+    <path
+      d="M 256 144 L 342 338 L 327 338 L 256 180 L 185 338 L 170 338 Z"
+      stroke="#FFF6DD"
+      stroke-width="1.2"
+      stroke-opacity="0.7"
+    />
+    <!-- Acoustic Divergence Crossbar (Horizontal Neural Pulse across 'A') -->
+    <path
+      d="M 188 286 L 228 286 L 241 264 L 256 306 L 271 264 L 284 286 L 324 286"
+      stroke="#FFF2CF"
+      stroke-width="5.5"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+    />
+    <path
+      d="M 188 286 L 228 286 L 241 264 L 256 306 L 271 264 L 284 286 L 324 286"
+      stroke="#E8A838"
+      stroke-width="2"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+    />
+  </g>
+
+  <!-- Central Convergence Diamond Node (Worldline 1.048596) -->
+  <polygon
+    points="256,220 272,238 256,256 240,238"
+    fill="#E53E45"
+    stroke="#FFE09C"
+    stroke-width="2"
+    filter="url(#glowAmber)"
+  />
+  <circle cx="256" cy="238" r="3.5" fill="#FFF7E0" />
+</svg>

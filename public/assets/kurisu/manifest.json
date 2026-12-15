@@ -1,0 +1,222 @@
+{
+  "version": "2.0.0",
+  "character": "Makise Kurisu",
+  "displayName": "[紅莉栖]",
+  "system": "Amadeus System // Viktor Chondria University",
+  "artStyle": "Steins;Gate 0 (huke Visual Novel)",
+  "dimensions": {
+    "width": 768,
+    "height": 1024
+  },
+  "format": "image/png",
+  "transparent": true,
+  "defaultEmotion": "neutral",
+  "blinkSprite": "neutral_blink.png",
+  "halfMouthSprite": "neutral_half.png",
+  "brand": {
+    "crest": "amadeus-crest.svg",
+    "appIcon": "app-icon.png"
+  },
+  "emotions": [
+    "neutral",
+    "happy",
+    "tsundere",
+    "annoyed",
+    "surprised",
+    "thinking",
+    "serious",
+    "gentle"
+  ],
+  "rigAnchors": {
+    "faceCenter": {
+      "x": 0.4784,
+      "y": 0.3199
+    },
+    "eyeBandY": {
+      "top": 0.266,
+      "bottom": 0.32
+    },
+    "mouthCenter": {
+      "x": 0.4806,
+      "y": 0.3602
+    },
+    "neckPivot": {
+      "x": 0.4935,
+      "y": 0.4102
+    },
+    "chestCenter": {
+      "x": 0.4775,
+      "y": 0.5566
+    },
+    "hairBounds": {
+      "leftX": 0.325,
+      "rightX": 0.878,
+      "topY": 0.1338,
+      "bottomY": 0.7998
+    }
+  },
+  "expressions": {
+    "neutral": {
+      "closed": "neutral.png",
+      "half": "neutral_half.png",
+      "open": "neutral_open.png",
+      "blink": "neutral_blink.png"
+    },
+    "happy": {
+      "closed": "happy.png",
+      "half": "neutral_half.png",
+      "open": "happy_open.png",
+      "blink": "neutral_blink.png"
+    },
+    "tsundere": {
+      "closed": "tsundere.png",
+      "half": "neutral_half.png",
+      "open": "tsundere_open.png",
+      "blink": "neutral_blink.png"
+    },
+    "annoyed": {
+      "closed": "annoyed.png",
+      "half": "neutral_half.png",
+      "open": "annoyed_open.png",
+      "blink": "neutral_blink.png"
+    },
+    "surprised": {
+      "closed": "surprised.png",
+      "half": "neutral_half.png",
+      "open": "neutral_open.png",
+      "blink": "neutral_blink.png"
+    },
+    "thinking": {
+      "closed": "thinking.png",
+      "half": "neutral_half.png",
+      "open": "neutral_open.png",
+      "blink": "neutral_blink.png"
+    },
+    "serious": {
+      "closed": "serious.png",
+      "half": "neutral_half.png",
+      "open": "neutral_open.png",
+      "blink": "neutral_blink.png"
+    },
+    "gentle": {
+      "closed": "gentle.png",
+      "half": "neutral_half.png",
+      "open": "happy_open.png",
+      "blink": "neutral_blink.png"
+    }
+  },
+  "sprites": {
+    "neutral": {
+      "file": "neutral.png",
+      "width": 768,
+      "height": 1024,
+      "emotion": "neutral",
+      "mouth": "closed",
+      "eyes": "open"
+    },
+    "neutral_half": {
+      "file": "neutral_half.png",
+      "width": 768,
+      "height": 1024,
+      "emotion": "neutral",
+      "mouth": "half",
+      "eyes": "open"
+    },
+    "neutral_open": {
+      "file": "neutral_open.png",
+      "width": 768,
+      "height": 1024,
+      "emotion": "neutral",
+      "mouth": "open",
+      "eyes": "open"
+    },
+    "neutral_blink": {
+      "file": "neutral_blink.png",
+      "width": 768,
+      "height": 1024,
+      "emotion": "neutral",
+      "mouth": "closed",
+      "eyes": "closed"
+    },
+    "happy": {
+      "file": "happy.png",
+      "width": 768,
+      "height": 1024,
+      "emotion": "happy",
+      "mouth": "closed",
+      "eyes": "open"
+    },
+    "happy_open": {
+      "file": "happy_open.png",
+      "width": 768,
+      "height": 1024,
+      "emotion": "happy",
+      "mouth": "open",
+      "eyes": "open"
+    },
+    "tsundere": {
+      "file": "tsundere.png",
+      "width": 768,
+      "height": 1024,
+      "emotion": "tsundere",
+      "mouth": "closed",
+      "eyes": "open"
+    },
+    "tsundere_open": {
+      "file": "tsundere_open.png",
+      "width": 768,
+      "height": 1024,
+      "emotion": "tsundere",
+      "mouth": "open",
+      "eyes": "open"
+    },
+    "annoyed": {
+      "file": "annoyed.png",
+      "width": 768,
+      "height": 1024,
+      "emotion": "annoyed",
+      "mouth": "closed",
+      "eyes": "open"
+    },
+    "annoyed_open": {
+      "file": "annoyed_open.png",
+      "width": 768,
+      "height": 1024,
+      "emotion": "annoyed",
+      "mouth": "open",
+      "eyes": "open"
+    },
+    "surprised": {
+      "file": "surprised.png",
+      "width": 768,
+      "height": 1024,
+      "emotion": "surprised",
+      "mouth": "open",
+      "eyes": "open"
+    },
+    "thinking": {
+      "file": "thinking.png",
+      "width": 768,
+      "height": 1024,
+      "emotion": "thinking",
+      "mouth": "closed",
+      "eyes": "open"
+    },
+    "serious": {
+      "file": "serious.png",
+      "width": 768,
+      "height": 1024,
+      "emotion": "serious",
+      "mouth": "closed",
+      "eyes": "open"
+    },
+    "gentle": {
+      "file": "gentle.png",
+      "width": 768,
+      "height": 1024,
+      "emotion": "gentle",
+      "mouth": "closed",
+      "eyes": "open"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+appId: edu.viktorchondria.amadeus.kurisu
+productName: Amadeus [紅莉栖]
+directories:
+  output: release
+files:
+  - dist/**/*
+  - dist-electron/**/*
+  - package.json
+win:
+  target:
+    - dir
+  icon: public/assets/app-icon.png
+asar: true
